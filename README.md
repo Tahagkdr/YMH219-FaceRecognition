@@ -26,9 +26,10 @@ OpenCV ile kameradan veya resimden yüz algılayan ve yerel örneklerle tanıma 
 
 ## Ekran Görüntüleri
 
-![Tanıma 1](ekran1.png)
+![Tanıma 1](ekran1.jpeg)
 
 ![Tanıma 2](ekran2.png)
+!
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
